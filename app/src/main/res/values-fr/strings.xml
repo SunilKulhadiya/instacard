@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">InstaCard</string>
+    <string name="flash_off">Flash Off</string>
+
+    <string name="title_instacard">Instacard</string>
+
+    <string name="hello_user">Bonjour, </string>
+
+    <string name="filters">Filtres</string>
+
+    <string name="back">Retour</string>
+
+    <string name="search">Recherche</string>
+
+    <string name="help">Aide</string>
+
+    <string name="profile">Profil</string>
+
+    <string name="sort">Trier</string>
+    <string name="all_cards">Toutes les cartes</string>
+
+    <string name="debit_card">Débit</string>
+    <string name="credit_card">Crédit</string>
+    <string name="prepaid_card">Prépayée</string>
+    <string name="gift_card">Carte cadeau</string>
+
+    <string name="debit_card_full">Carte de débit</string>
+    <string name="credit_card_full">Carte de crédit</string>
+    <string name="prepaid_card_full">Carte prépayée</string>
+    <string name="gift_card_full">Carte cadeau</string>
+
+    <string name="close">Fermer</string>
+
+    <string name="settings">Paramètres</string>
+    <string name="profile_settings">Paramètres du profil</string>
+    <string name="languages">Langues</string>
+    <string name="dark_mode">Mode sombre</string>
+    <string name="help_support">Aide et support</string>
+    <string name="sign_out">Se déconnecter</string>
+    <string name="version">Version 1.0.0</string>
+
+    <string name="user_name">Nirdesh Malik</string>
+    <string name="user_email">user@example.com</string>
+
+    <string name="english">Anglais</string>
+    <string name="arabic">Arabe</string>
+    <string name="french">Français</string>
+
+    <string name="virtual">Virtuel</string>
+    <string name="universal">Universel</string>
+
+    <string name="tap_view_details">Appuyez pour voir les détails et</string>
+    <string name="swipe_left_next_cards">Glissez vers la gauche pour voir les cartes suivantes</string>
+    <string name="swipe_right">Glissez vers la droite</string>
+    <string name="see_previous_cards">pour voir les cartes précédentes</string>
+    <string name="add_instacard">Ajouter Instacard</string>
+    <string name="add_gift_card">Ajouter une carte cadeau</string>
+
+</resources>

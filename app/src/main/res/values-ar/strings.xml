@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">إنستاكارد</string>
+    <string name="flash_off">Flash Off</string>
+
+    <string name="title_instacard">إنستاكارد</string>
+
+    <string name="hello_user">مرحباً،</string>
+
+    <string name="filters">الفلاتر</string>
+
+    <string name="back">رجوع</string>
+
+    <string name="search">بحث</string>
+
+    <string name="help">مساعدة</string>
+
+    <string name="profile">الملف الشخصي</string>
+
+    <string name="sort">ترتيب</string>
+
+    <string name="all_cards">كل البطاقات</string>
+
+    <string name="debit_card">بطاقة خصم</string>
+    <string name="credit_card">بطاقة ائتمان</string>
+    <string name="prepaid_card">بطاقة مسبقة الدفع</string>
+    <string name="gift_card">بطاقة هدية</string>
+
+    <string name="debit_card_full">بطاقة الخصم</string>
+    <string name="credit_card_full">بطاقة الائتمان</string>
+    <string name="prepaid_card_full">بطاقة مسبقة الدفع</string>
+    <string name="gift_card_full">بطاقة هدية</string>
+
+    <string name="close">إغلاق</string>
+
+    <string name="settings">الإعدادات</string>
+    <string name="profile_settings">إعدادات الملف الشخصي</string>
+    <string name="languages">اللغات</string>
+    <string name="dark_mode">الوضع الداكن</string>
+    <string name="help_support">المساعدة والدعم</string>
+    <string name="sign_out">تسجيل الخروج</string>
+    <string name="version">الإصدار 1.0.0</string>
+
+    <string name="user_name">نيرديش مالك</string>
+    <string name="user_email">user@example.com</string>
+
+    <string name="english">الإنجليزية</string>
+    <string name="arabic">العربية</string>
+    <string name="french">الفرنسية</string>
+
+    <string name="virtual">افتراضي</string>
+    <string name="universal">عالمي</string>
+
+    <string name="tap_view_details">اضغط لعرض التفاصيل و</string>
+    <string name="swipe_left_next_cards">اسحب لليسار لرؤية البطاقات التالية</string>
+    <string name="swipe_right">اسحب لليمين</string>
+    <string name="see_previous_cards">لرؤية البطاقات السابقة</string>
+    <string name="add_instacard">إضافة بطاقة إنستاكارد</string>
+    <string name="add_gift_card">إضافة بطاقة هدية</string>
+
+</resources>
